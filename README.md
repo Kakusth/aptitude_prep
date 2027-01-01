@@ -270,3 +270,24 @@ A topic is completed only when I can:
 6. Explain and correct my mistakes.
 
 **Final Goal: Become placement-test ready, not just syllabus-complete.**
+
+
+---
+
+# Study Notes and Quick Revision
+
+Use these notes for concept revision, formula recall, shortcut review and last-minute preparation before company aptitude rounds.
+
+| Area | Notes |
+|---|---|
+| Number System | [Number System & Simplification](01-Quantitative-Aptitude/Number-System/NUMBER-SYSTEM-AND-SIMPLIFICATION-NOTES.md) |
+| Arithmetic | [Arithmetic Placement Notes](01-Quantitative-Aptitude/Arithmetic/ARITHMETIC-PLACEMENT-NOTES.md) |
+| Time, Work & Distance | [Time, Work & Distance Notes](01-Quantitative-Aptitude/Time-Work-Distance/TIME-WORK-DISTANCE-REVISION-NOTES.md) |
+| Algebra, Advanced Quant & Geometry | [Advanced Quant Notes](01-Quantitative-Aptitude/ADVANCED-QUANT-ALGEBRA-GEOMETRY-NOTES.md) |
+| Data Interpretation | [DI Revision Notes](02-Data-Interpretation/DI-PLACEMENT-REVISION-NOTES.md) |
+| Logical Reasoning | [Logical Reasoning Notes](03-Logical-Reasoning/LOGICAL-REASONING-PLACEMENT-NOTES.md) |
+| Verbal Ability | [Verbal Ability Notes](04-Verbal-Ability/VERBAL-ABILITY-PLACEMENT-NOTES.md) |
+| Technical Aptitude | [Technical Aptitude Notes](05-Technical-Aptitude/TECHNICAL-APTITUDE-PLACEMENT-NOTES.md) |
+| Before a company round | [Last-Minute Revision Handbook](06-Mock-Tests/COMPANY-ROUND-LAST-MINUTE-REVISION.md) |
+
+**How to use:** Learn the concept first, practise varied patterns, then use the relevant notes for revision. The last-minute handbook is a final recap—not a replacement for practice.
