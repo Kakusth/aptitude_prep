@@ -18,33 +18,101 @@ Mark a topic complete only after learning the fundamentals, practising different
 ## Topic completion checklist
 
 ### 01 — Quantitative Aptitude
-- [ ] Number System and fundamentals
-- [ ] Simplification
-- [ ] HCF and LCM
-- [ ] Percentage
-- [ ] Average
-- [ ] Ratio and Proportion
-- [ ] Partnership
-- [ ] Profit, Loss and Discount
-- [ ] Simple and Compound Interest
-- [ ] Mixture and Alligation
-- [ ] Problems on Ages
-- [ ] Time and Work
-- [ ] Work and Wages
-- [ ] Pipes and Cisterns
-- [ ] Time, Speed and Distance
-- [ ] Trains, Boats and Streams
-- [ ] Races
-- [ ] Algebra and Equations
-- [ ] Permutation and Combination
-- [ ] Probability
-- [ ] Number Series
-- [ ] Set Theory
-- [ ] Progressions (AP/GP)
-- [ ] Geometry
-- [ ] Mensuration
-- [ ] Coordinate Geometry
 
+#### A. Number System and Fundamentals
+- [ ] Types of numbers: natural, whole, integers, rational, irrational, real
+- [ ] Even and odd numbers
+- [ ] Prime and composite numbers
+- [ ] Co-prime numbers
+- [ ] Divisibility rules (2–11 and extended tests)
+- [ ] Factors and multiples
+- [ ] Prime factorization
+- [ ] Number of factors and sum of factors
+- [ ] HCF and LCM: basic and application problems
+- [ ] Remainders and modular arithmetic
+- [ ] Unit digit and cyclicity
+- [ ] Last two digits
+- [ ] Factorials and trailing zeros
+- [ ] Fractions and decimals
+- [ ] Simplification and BODMAS
+- [ ] Surds and indices
+- [ ] Squares, cubes and roots
+
+#### B. Arithmetic
+- [ ] Percentage: basic, increase/decrease, successive change
+- [ ] Percentage comparison and population-based problems
+- [ ] Ratio and proportion: direct, inverse, compound
+- [ ] Continued proportion and variation
+- [ ] Average: simple, weighted, combined
+- [ ] Profit and loss
+- [ ] Cost price, selling price and marked price
+- [ ] Discount and successive discounts
+- [ ] Simple interest
+- [ ] Compound interest
+- [ ] Difference between SI and CI
+- [ ] Installments and variable-rate interest
+- [ ] Mixture and alligation
+- [ ] Replacement and repeated dilution
+- [ ] Partnership
+- [ ] Problems on ages
+- [ ] Shares and investments
+
+#### C. Time, Work and Distance
+- [ ] Time and work: individual and combined work
+- [ ] Efficiency and work equivalence
+- [ ] Alternate-day work
+- [ ] Work and wages
+- [ ] Pipes and cisterns
+- [ ] Inlet and outlet problems
+- [ ] Time, speed and distance
+- [ ] Average speed
+- [ ] Relative speed
+- [ ] Problems on trains
+- [ ] Boats and streams
+- [ ] Races and circular tracks
+- [ ] Meeting and overtaking problems
+
+#### D. Algebra
+- [ ] Algebraic expressions and identities
+- [ ] Linear equations in one variable
+- [ ] Linear equations in two variables
+- [ ] Simultaneous equations
+- [ ] Quadratic equations
+- [ ] Roots and nature of roots
+- [ ] Inequalities
+- [ ] Algebraic fractions
+- [ ] Word problems using equations
+
+#### E. Modern Mathematics
+- [ ] Fundamental counting principle
+- [ ] Permutation
+- [ ] Circular permutation
+- [ ] Combination
+- [ ] Selection and arrangement restrictions
+- [ ] Probability: basic and complementary events
+- [ ] Independent and dependent events
+- [ ] Conditional probability (where required)
+- [ ] Set theory and Venn diagram problems
+- [ ] Progressions: AP
+- [ ] Progressions: GP
+- [ ] Number series and missing terms
+
+#### F. Geometry and Mensuration
+- [ ] Lines and angles
+- [ ] Triangles and their properties
+- [ ] Similarity and congruence
+- [ ] Quadrilaterals and polygons
+- [ ] Circles, chords and tangents
+- [ ] Perimeter and area of 2D shapes
+- [ ] Surface area and volume of 3D shapes
+- [ ] Cubes, cuboids, cylinders, cones and spheres
+- [ ] Coordinate geometry basics
+
+#### G. Quantitative Data and Applied Problems
+- [ ] Data-based arithmetic word problems
+- [ ] Mathematical comparison and approximation
+- [ ] Quantitative aptitude mixed sets
+- [ ] Company-specific quantitative question patterns
 ### 02 — Data Interpretation
 - [ ] Tables
 - [ ] Bar Graphs
