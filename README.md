@@ -1,204 +1,272 @@
-# Placement Aptitude Tracker
+# Placement Aptitude Preparation Tracker
 
-**Start date:** 3 January 2027  
-**Goal:** Prepare systematically for campus placement aptitude assessments.
+**Start Date:** 3 January 2027  
+**Goal:** Prepare for campus placements and company aptitude assessments.
 
-## How to track a topic
-Mark a topic complete only after learning the fundamentals, practising different question patterns, taking a timed test, and reviewing mistakes.
+## How to use this tracker
 
-## Preparation sections
-1. Quantitative Aptitude
-2. Data Interpretation
-3. Logical Reasoning
-4. Verbal Ability
-5. Technical Aptitude
-6. Mock Tests
-7. Progress Reports
+Mark a topic complete only after:
 
-## Topic completion checklist
+- [ ] Learned the basic concepts and formulas.
+- [ ] Practised different question patterns.
+- [ ] Solved a mixed or timed test.
+- [ ] Revised mistakes and important shortcuts.
 
-### 01 — Quantitative Aptitude
+---
 
-#### A. Number System and Fundamentals
-- [ ] Types of numbers: natural, whole, integers, rational, irrational, real
-- [ ] Even and odd numbers
-- [ ] Prime and composite numbers
-- [ ] Co-prime numbers
-- [ ] Divisibility rules (2–11 and extended tests)
-- [ ] Factors and multiples
-- [ ] Prime factorization
-- [ ] Number of factors and sum of factors
-- [ ] HCF and LCM: basic and application problems
-- [ ] Remainders and modular arithmetic
-- [ ] Unit digit and cyclicity
-- [ ] Last two digits
-- [ ] Factorials and trailing zeros
-- [ ] Fractions and decimals
-- [ ] Simplification and BODMAS
-- [ ] Surds and indices
-- [ ] Squares, cubes and roots
+# 1. Quantitative Aptitude
 
-#### B. Arithmetic
-- [ ] Percentage: basic, increase/decrease, successive change
-- [ ] Percentage comparison and population-based problems
-- [ ] Ratio and proportion: direct, inverse, compound
-- [ ] Continued proportion and variation
-- [ ] Average: simple, weighted, combined
-- [ ] Profit and loss
-- [ ] Cost price, selling price and marked price
-- [ ] Discount and successive discounts
-- [ ] Simple interest
-- [ ] Compound interest
-- [ ] Difference between SI and CI
-- [ ] Installments and variable-rate interest
-- [ ] Mixture and alligation
-- [ ] Replacement and repeated dilution
+## A. Number System and Fundamentals
+
+- [ ] Number System
+- [ ] Natural, Whole, Integer and Rational Numbers
+- [ ] Prime and Composite Numbers
+- [ ] Divisibility Rules
+- [ ] Factors and Multiples
+- [ ] Remainders
+- [ ] Unit Digit and Cyclicity
+- [ ] Number of Factors
+- [ ] Factorials and Trailing Zeros
+- [ ] HCF and LCM
+- [ ] Fractions and Decimals
+- [ ] Simplification
+- [ ] Surds and Indices
+
+## B. Arithmetic
+
+- [ ] Percentage
+- [ ] Successive Percentage Changes
+- [ ] Average
+- [ ] Ratio and Proportion
 - [ ] Partnership
-- [ ] Problems on ages
-- [ ] Shares and investments
+- [ ] Profit and Loss
+- [ ] Discount and Marked Price
+- [ ] Simple Interest
+- [ ] Compound Interest
+- [ ] Mixture and Alligation
+- [ ] Problems on Ages
 
-#### C. Time, Work and Distance
-- [ ] Time and work: individual and combined work
-- [ ] Efficiency and work equivalence
-- [ ] Alternate-day work
-- [ ] Work and wages
-- [ ] Pipes and cisterns
-- [ ] Inlet and outlet problems
-- [ ] Time, speed and distance
-- [ ] Average speed
-- [ ] Relative speed
-- [ ] Problems on trains
-- [ ] Boats and streams
-- [ ] Races and circular tracks
-- [ ] Meeting and overtaking problems
+## C. Time, Work and Distance
 
-#### D. Algebra
-- [ ] Algebraic expressions and identities
-- [ ] Linear equations in one variable
-- [ ] Linear equations in two variables
-- [ ] Simultaneous equations
-- [ ] Quadratic equations
-- [ ] Roots and nature of roots
+- [ ] Time and Work
+- [ ] Work and Wages
+- [ ] Pipes and Cisterns
+- [ ] Time, Speed and Distance
+- [ ] Relative Speed
+- [ ] Problems on Trains
+- [ ] Boats and Streams
+- [ ] Races and Circular Tracks
+
+## D. Algebra
+
+- [ ] Basic Algebra
+- [ ] Algebraic Identities
+- [ ] Linear Equations
+- [ ] Quadratic Equations
 - [ ] Inequalities
-- [ ] Algebraic fractions
-- [ ] Word problems using equations
+- [ ] Equations Based on Ages
 
-#### E. Modern Mathematics
-- [ ] Fundamental counting principle
+## E. Advanced Quantitative Aptitude
+
 - [ ] Permutation
-- [ ] Circular permutation
 - [ ] Combination
-- [ ] Selection and arrangement restrictions
-- [ ] Probability: basic and complementary events
-- [ ] Independent and dependent events
-- [ ] Conditional probability (where required)
-- [ ] Set theory and Venn diagram problems
-- [ ] Progressions: AP
-- [ ] Progressions: GP
-- [ ] Number series and missing terms
+- [ ] Probability
+- [ ] Number Series
+- [ ] Missing Number
+- [ ] Set Theory
+- [ ] Progressions: AP and GP
 
-#### F. Geometry and Mensuration
-- [ ] Lines and angles
-- [ ] Triangles and their properties
-- [ ] Similarity and congruence
-- [ ] Quadrilaterals and polygons
-- [ ] Circles, chords and tangents
-- [ ] Perimeter and area of 2D shapes
-- [ ] Surface area and volume of 3D shapes
-- [ ] Cubes, cuboids, cylinders, cones and spheres
-- [ ] Coordinate geometry basics
+## F. Geometry and Mensuration
 
-#### G. Quantitative Data and Applied Problems
-- [ ] Data-based arithmetic word problems
-- [ ] Mathematical comparison and approximation
-- [ ] Quantitative aptitude mixed sets
-- [ ] Company-specific quantitative question patterns
-### 02 — Data Interpretation
+- [ ] Basic Geometry
+- [ ] Lines and Angles
+- [ ] Triangles
+- [ ] Quadrilaterals and Polygons
+- [ ] Circles
+- [ ] Area of 2D Shapes
+- [ ] Surface Area and Volume of 3D Shapes
+- [ ] Coordinate Geometry
+
+---
+
+# 2. Data Interpretation
+
+## A. Basic Data Interpretation
+
 - [ ] Tables
 - [ ] Bar Graphs
 - [ ] Line Graphs
 - [ ] Pie Charts
 - [ ] Mixed Graphs
-- [ ] Caselets
-- [ ] Missing Data
-- [ ] Percentage / Ratio / Average-based DI
+- [ ] Caselet-Based DI
+
+## B. Advanced Data Interpretation
+
+- [ ] Missing Data Interpretation
+- [ ] Percentage-Based DI
+- [ ] Ratio-Based DI
+- [ ] Average-Based DI
+- [ ] Comparison-Based DI
 - [ ] Data Sufficiency
 
-### 03 — Logical Reasoning
-- [ ] Analogy and Classification
+---
+
+# 3. Logical Reasoning
+
+## A. Basic Reasoning
+
+- [ ] Analogy
+- [ ] Classification and Odd One Out
 - [ ] Coding and Decoding
-- [ ] Number and Alphabet Series
+- [ ] Number Series
+- [ ] Alphabet Series
 - [ ] Alphabet Test
 - [ ] Ranking and Ordering
+- [ ] Mathematical Operations
+- [ ] Venn Diagrams
+
+## B. Relationship and Direction
+
 - [ ] Blood Relations
 - [ ] Direction Sense
-- [ ] Calendars
-- [ ] Clock Reasoning
-- [ ] Syllogisms
-- [ ] Venn Diagrams
-- [ ] Mathematical Operations
+- [ ] Distance and Direction
+- [ ] Calendar
+- [ ] Clock-Based Reasoning
+
+## C. Arrangements and Puzzles
+
 - [ ] Linear Seating Arrangement
 - [ ] Circular Seating Arrangement
-- [ ] Floor and Box Puzzles
-- [ ] Scheduling and Comparison Puzzles
+- [ ] Square and Rectangular Arrangements
+- [ ] Floor-Based Puzzles
+- [ ] Box-Based Puzzles
+- [ ] Scheduling Puzzles
+- [ ] Comparison-Based Puzzles
+
+## D. Logical and Analytical Reasoning
+
+- [ ] Syllogism
 - [ ] Statement and Conclusion
 - [ ] Statement and Assumption
 - [ ] Statement and Argument
 - [ ] Cause and Effect
 - [ ] Course of Action
+- [ ] Data Sufficiency
 - [ ] Logical Deduction
-- [ ] Non-verbal Reasoning
-- [ ] Figure Series and Patterns
-- [ ] Mirror and Water Images
+
+## E. Non-Verbal Reasoning
+
+- [ ] Figure Series
+- [ ] Figure Classification
+- [ ] Mirror Images
+- [ ] Water Images
 - [ ] Paper Folding and Cutting
 - [ ] Embedded Figures
+- [ ] Pattern Completion
 
-### 04 — Verbal Ability
+---
+
+# 4. Verbal Ability
+
+## A. Grammar Fundamentals
+
 - [ ] Parts of Speech
-- [ ] Nouns, Pronouns, Verbs, Adjectives and Adverbs
+- [ ] Nouns and Pronouns
+- [ ] Verbs and Adjectives
+- [ ] Adverbs
 - [ ] Tenses
 - [ ] Subject-Verb Agreement
-- [ ] Articles, Prepositions and Conjunctions
+- [ ] Articles
+- [ ] Prepositions
+- [ ] Conjunctions
+
+## B. Grammar Applications
+
 - [ ] Active and Passive Voice
 - [ ] Direct and Indirect Speech
 - [ ] Error Detection
 - [ ] Sentence Correction
 - [ ] Fill in the Blanks
 - [ ] Sentence Completion
-- [ ] Synonyms and Antonyms
-- [ ] One-word Substitution
+
+## C. Vocabulary
+
+- [ ] Synonyms
+- [ ] Antonyms
+- [ ] One-Word Substitution
 - [ ] Idioms and Phrases
 - [ ] Word Usage
+- [ ] Commonly Confused Words
+
+## D. Reading and Comprehension
+
 - [ ] Reading Comprehension
 - [ ] Para Jumbles
+- [ ] Sentence Rearrangement
 - [ ] Paragraph Completion
 - [ ] Critical Reading
 
-### 05 — Technical Aptitude
-- [ ] Pseudocode and Output Prediction
+---
+
+# 5. Technical Placement Aptitude
+
+- [ ] Pseudocode
+- [ ] Output Prediction
 - [ ] Programming Logic
 - [ ] Flowcharts
 - [ ] Debugging
-- [ ] Basic SQL
-- [ ] Computer Fundamentals
+- [ ] Basic SQL Questions
+- [ ] Basic Computer Fundamentals
 
-### 06 — Mock Tests
-- [ ] Quantitative Aptitude Mock
-- [ ] Data Interpretation Mock
-- [ ] Logical Reasoning Mock
-- [ ] Verbal Ability Mock
-- [ ] Full Aptitude Mock 1
-- [ ] Full Aptitude Mock 2
-- [ ] Full Aptitude Mock 3
-- [ ] Company-specific Mock Tests
+---
 
-## Practice log
+# 6. Revision and Mock Tests
 
-| Date | Topic | Questions attempted | Correct | Accuracy | Mistakes to revisit |
-|---|---|---:|---:|---:|---|
-| 2027-01-03 | | | | | |
+## Weekly Revision
 
-## Completion standard
-A topic is mastered when I can recognise its common patterns, choose an appropriate method, solve unfamiliar questions independently, work within a reasonable time, and explain my mistakes.
+- [ ] Week 1 Revision
+- [ ] Week 2 Revision
+- [ ] Week 3 Revision
+- [ ] Week 4 Revision
+- [ ] Week 5 Revision
+- [ ] Week 6 Revision
+- [ ] Week 7 Revision
+- [ ] Week 8 Revision
 
-**Reminder:** Watching a lecture alone does not count as completing a topic.
+## Mock Tests
+
+- [ ] Quantitative Aptitude Mock Test
+- [ ] Logical Reasoning Mock Test
+- [ ] Verbal Ability Mock Test
+- [ ] Data Interpretation Mock Test
+- [ ] Full Aptitude Mock Test 1
+- [ ] Full Aptitude Mock Test 2
+- [ ] Full Aptitude Mock Test 3
+- [ ] Full Aptitude Mock Test 4
+- [ ] Company-Specific Mock Tests
+
+---
+
+# 7. Daily Progress Log
+
+Use this template whenever you finish a study session.
+
+| Date       | Topic | Questions Solved | Accuracy | Mistakes Revised |
+| ---------- | ----- | ---------------- | -------- | ---------------- |
+| 03-01-2027 |       |                  |          |                  |
+|            |       |                  |          |                  |
+
+## Important Rule
+
+Watching a lecture does not mean a topic is completed.
+
+A topic is completed only when I can:
+
+1. Understand the concept without looking at the solution.
+2. Identify the question pattern.
+3. Select the correct formula or approach.
+4. Solve unfamiliar questions independently.
+5. Solve questions within a reasonable time.
+6. Explain and correct my mistakes.
+
+**Final Goal: Become placement-test ready, not just syllabus-complete.**
